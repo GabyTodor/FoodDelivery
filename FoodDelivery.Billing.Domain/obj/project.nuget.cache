@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZRh5l32i4/A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Gaby\\RiderProjects\\FoodDelivery\\FoodDelivery.Billing.Domain\\FoodDelivery.Billing.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gaby\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Gaby\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Gaby\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.0\\system.diagnostics.diagnosticsource.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

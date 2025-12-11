@@ -1,0 +1,6 @@
+@FoodDelivery.Billing.API_HostAddress = https://localhost:44326
+
+GET {{FoodDelivery.Billing.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

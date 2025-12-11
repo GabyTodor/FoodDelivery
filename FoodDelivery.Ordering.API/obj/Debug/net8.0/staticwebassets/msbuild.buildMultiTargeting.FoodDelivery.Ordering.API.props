@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\FoodDelivery.Ordering.API.props" />
+</Project>

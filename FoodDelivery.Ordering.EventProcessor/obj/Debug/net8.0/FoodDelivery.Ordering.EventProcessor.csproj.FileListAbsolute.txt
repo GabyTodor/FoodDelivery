@@ -1,0 +1,14 @@
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\bin\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.exe
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\bin\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.deps.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\bin\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.runtimeconfig.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\bin\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\bin\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.AssemblyInfoInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.AssemblyInfo.cs
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.csproj.CoreCompileInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\refint\FoodDelivery.Ordering.EventProcessor.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\FoodDelivery.Ordering.EventProcessor.genruntimeconfig.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.EventProcessor\obj\Debug\net8.0\ref\FoodDelivery.Ordering.EventProcessor.dll

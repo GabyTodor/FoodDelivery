@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "7MinAvMbHStRsStkYnbekiCqhPgqg2ocedibvSLJ3JY=",
+  "Source": "FoodDelivery.Ordering.API",
+  "BasePath": "_content/FoodDelivery.Ordering.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

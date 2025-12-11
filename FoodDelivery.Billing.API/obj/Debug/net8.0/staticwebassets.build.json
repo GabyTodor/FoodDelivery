@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "WpZ2RtAJELh1LW8KxBfvI6imtl5XtyRYa+cG5FsMTYg=",
+  "Source": "FoodDelivery.Billing.API",
+  "BasePath": "_content/FoodDelivery.Billing.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

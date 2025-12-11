@@ -1,0 +1,17 @@
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\bin\Debug\net8.0\FoodDelivery.Billing.Data.deps.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\bin\Debug\net8.0\FoodDelivery.Billing.Data.runtimeconfig.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\bin\Debug\net8.0\FoodDelivery.Billing.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\bin\Debug\net8.0\FoodDelivery.Billing.Data.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\bin\Debug\net8.0\FoodDelivery.Billing.Domain.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\bin\Debug\net8.0\FoodDelivery.Billing.Domain.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.csproj.AssemblyReference.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.AssemblyInfoInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.AssemblyInfo.cs
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.csproj.CoreCompileInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDeli.B3A2FAF9.Up2Date
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\refint\FoodDelivery.Billing.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\FoodDelivery.Billing.Data.genruntimeconfig.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Data\obj\Debug\net8.0\ref\FoodDelivery.Billing.Data.dll

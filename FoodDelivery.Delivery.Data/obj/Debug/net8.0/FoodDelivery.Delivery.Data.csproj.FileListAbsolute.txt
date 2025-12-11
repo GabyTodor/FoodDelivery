@@ -1,0 +1,15 @@
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\bin\Debug\net8.0\FoodDelivery.Delivery.Data.deps.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\bin\Debug\net8.0\FoodDelivery.Delivery.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\bin\Debug\net8.0\FoodDelivery.Delivery.Data.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\bin\Debug\net8.0\FoodDelivery.Delivery.Domain.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\bin\Debug\net8.0\FoodDelivery.Delivery.Domain.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDelivery.Delivery.Data.csproj.AssemblyReference.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDelivery.Delivery.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDelivery.Delivery.Data.AssemblyInfoInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDelivery.Delivery.Data.AssemblyInfo.cs
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDelivery.Delivery.Data.csproj.CoreCompileInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDeli.195281F9.Up2Date
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDelivery.Delivery.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\refint\FoodDelivery.Delivery.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\FoodDelivery.Delivery.Data.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Delivery.Data\obj\Debug\net8.0\ref\FoodDelivery.Delivery.Data.dll

@@ -1,0 +1,12 @@
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\bin\Debug\net8.0\FoodDelivery.Billing.Domain.deps.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\bin\Debug\net8.0\FoodDelivery.Billing.Domain.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\bin\Debug\net8.0\FoodDelivery.Billing.Domain.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\FoodDelivery.Billing.Domain.csproj.AssemblyReference.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\FoodDelivery.Billing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\FoodDelivery.Billing.Domain.AssemblyInfoInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\FoodDelivery.Billing.Domain.AssemblyInfo.cs
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\FoodDelivery.Billing.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\FoodDelivery.Billing.Domain.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\refint\FoodDelivery.Billing.Domain.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\FoodDelivery.Billing.Domain.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Billing.Domain\obj\Debug\net8.0\ref\FoodDelivery.Billing.Domain.dll

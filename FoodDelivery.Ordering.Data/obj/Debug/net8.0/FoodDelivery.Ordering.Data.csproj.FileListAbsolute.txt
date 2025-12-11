@@ -1,0 +1,17 @@
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\bin\Debug\net8.0\FoodDelivery.Ordering.Data.deps.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\bin\Debug\net8.0\FoodDelivery.Ordering.Data.runtimeconfig.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\bin\Debug\net8.0\FoodDelivery.Ordering.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\bin\Debug\net8.0\FoodDelivery.Ordering.Data.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\bin\Debug\net8.0\FoodDelivery.Ordering.Domain.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\bin\Debug\net8.0\FoodDelivery.Ordering.Domain.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.csproj.AssemblyReference.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.AssemblyInfoInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.AssemblyInfo.cs
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.csproj.CoreCompileInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDeli.A8C962DE.Up2Date
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\refint\FoodDelivery.Ordering.Data.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\FoodDelivery.Ordering.Data.genruntimeconfig.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDelivery.Ordering.Data\obj\Debug\net8.0\ref\FoodDelivery.Ordering.Data.dll

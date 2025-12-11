@@ -1,0 +1,14 @@
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\bin\Debug\net8.0\FoodDeliveryConsole.exe
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\bin\Debug\net8.0\FoodDeliveryConsole.deps.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\bin\Debug\net8.0\FoodDeliveryConsole.runtimeconfig.json
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\bin\Debug\net8.0\FoodDeliveryConsole.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\bin\Debug\net8.0\FoodDeliveryConsole.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\FoodDeliveryConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\FoodDeliveryConsole.AssemblyInfoInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\FoodDeliveryConsole.AssemblyInfo.cs
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\FoodDeliveryConsole.csproj.CoreCompileInputs.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\FoodDeliveryConsole.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\refint\FoodDeliveryConsole.dll
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\FoodDeliveryConsole.pdb
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\FoodDeliveryConsole.genruntimeconfig.cache
+C:\Users\Gaby\RiderProjects\FoodDelivery\FoodDeliveryConsole\obj\Debug\net8.0\ref\FoodDeliveryConsole.dll
